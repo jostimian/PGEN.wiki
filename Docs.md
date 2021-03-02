@@ -44,7 +44,7 @@ root
 |----bin
 |----README.md
 ```
-## **Command Line Arguments**
+## **2 Command Line Arguments**
 ### --fp
 specifies folder path where the project will be generated.
 ### --l
@@ -69,7 +69,7 @@ Creating project [Overriding generator options]
 ```bash
 pgen --fp path/to/root/folder --l generator --opt True --ope True
 ```
-## Generator File
+## **3 Generator File**
 ### options -> openTerminal
 Specifies if the terminal will be open after the project is generated
 **This can be overridden by ``--opt`` CLI argument**
